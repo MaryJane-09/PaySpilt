@@ -5,6 +5,7 @@ from sqlalchemy import pool
 
 from alembic import context
 from app.models import ledger  # noqa: F401
+from app.models import wallet  # noqa: F401
 
 from app.config import settings
 from app.models.base import Base

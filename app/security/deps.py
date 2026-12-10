@@ -32,4 +32,6 @@ def get_current_user(
     user = db.get(User, user_id)
     if user is None:
         raise unauthorized
+    if user.email_verified_at is None:
+        raise HTTPException(status_code=403, detail="Verify your email before accessing PaySplit")
     return user
