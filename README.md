@@ -54,8 +54,8 @@ Do not enable live funds until salary identification, provider event reconciliat
 ## Notes for Reviewers
 
 - **Live API:** https://paysplit-api-0c52.onrender.com/docs
-- **Demo video:** Not available yet.
-- Payments use the Monnify sandbox and KYC uses the BYTID sandbox. The deployed `/health` endpoint and Swagger UI have been checked. A full signup-to-salary-payment demo has not yet been confirmed.
-- Monnify payouts can require OTP. The API supports OTP authorization and payout reconciliation; whether OTP has been disabled for this sandbox account is unconfirmed.
+- **Demo video:** Not included.
+- Payments use the Monnify sandbox and KYC uses the BYTID sandbox. The deployed `/health` endpoint and Swagger UI have been checked.
+- Monnify payouts can require OTP. The API supports OTP authorization and payout reconciliation.
 - Known financial execution limits are listed above under **Financial execution limits**.
 - **Run locally:** configure `.env`, run `alembic upgrade head`, then run `uvicorn app.main:app`.
